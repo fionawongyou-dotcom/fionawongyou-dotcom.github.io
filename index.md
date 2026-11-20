@@ -2,14 +2,13 @@
 [[About]]
 # Research
 ## Cosmic Perspective
-### Space Art
-#### History
+### Space Art History
 [[The Evolution of Space Art：Dream, Monolith and Revelation]]
-#### Diverse Space Imagery
+#### Space Art in the Whole World
 [[Diverse Space Imaginaries in the New Space Age]]
 #### Space Technology and Human Subjectivity
 [[Human Bodies and Space Technology]]
-#### Dream Monolith Revelation
+#### Space Art Curation
 ##### Use Subjectivity as a Curatorial Method in Space Art
 [[Use Subjectivity as a Curatorial Method in Space Art]]
 ##### Curating Through the Lens of Ancient Chinese Natural History Cognition
