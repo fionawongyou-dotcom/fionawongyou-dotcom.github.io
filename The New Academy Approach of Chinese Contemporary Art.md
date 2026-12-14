@@ -9,6 +9,17 @@ Bringing together artists from multiple generations, the exhibition investigates
 
 The exhibition proposes the academy not merely as an educational institution, but as a site of artistic production, cultural reflection, and knowledge creation. Through this perspective, Chinese contemporary art is understood as an ongoing process of transformation that continuously negotiates local histories, global conditions, and future possibilities.
 
+# Exhibition Documentation
+
+![The New Academic Approach of Chinese Contemporary Art — gallery view with large-scale works](../../assets/new-academic-approach-01.jpg)
+![The New Academic Approach of Chinese Contemporary Art — installation view with projection and sculpture](../../assets/new-academic-approach-02.jpg)
+![The New Academic Approach of Chinese Contemporary Art — folding-panel installation](../../assets/new-academic-approach-03.jpg)
+![The New Academic Approach of Chinese Contemporary Art — gallery ceiling and installation](../../assets/new-academic-approach-04.jpg)
+![The New Academic Approach of Chinese Contemporary Art — dark installation with video work](../../assets/new-academic-approach-05.jpg)
+![The New Academic Approach of Chinese Contemporary Art — wide gallery overview](../../assets/new-academic-approach-06.jpg)
+![The New Academic Approach of Chinese Contemporary Art — video installation detail](../../assets/new-academic-approach-07.jpg)
+![The New Academic Approach of Chinese Contemporary Art — immersive media installation](../../assets/new-academic-approach-08.jpg)
+
 # Exhibition Information
 
 **Curator:** Liu Xuguang

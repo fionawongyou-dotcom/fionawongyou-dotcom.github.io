@@ -1,5 +1,16 @@
 ![](https://p.ipic.vip/5ohxs7.jpg)
+
 # The Flow
+
+# Exhibition Documentation
+
+![The Flow — exhibition view with suspended works](../../assets/the-flow-selected-01.png)
+![The Flow — suspended sculpture](../../assets/the-flow-selected-02.png)
+![The Flow — portrait works in the scaffold structure](../../assets/the-flow-selected-03.png)
+![The Flow — central installation](../../assets/the-flow-02.jpg)
+![The Flow — illuminated paintings and projection](../../assets/the-flow-05.jpg)
+![The Flow — video works in the dark gallery](../../assets/the-flow-06.jpg)
+![The Flow — hanging image works](../../assets/the-flow-07.jpg)
 
 # Exhibition Statement
 

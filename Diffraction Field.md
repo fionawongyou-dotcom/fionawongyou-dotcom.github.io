@@ -1,6 +1,4 @@
-![](https://p.ipic.vip/gao1t2.JPG)
-![](https://p.ipic.vip/x7bhcc.JPG)
-![](https://p.ipic.vip/gbcqeh.JPG)
+![Diffraction Field — exhibition poster](../../assets/diffraction-field-poster.png)
 # Diffraction Field
 
 # Exhibition Statement
@@ -12,6 +10,20 @@ The concept of diffraction serves as both a scientific phenomenon and a curatori
 Positioned within a technological ecosystem, CMA approaches media art as a dynamic site of negotiation between art, computer science, engineering, design, and biotechnology. The exhibition presents nearly thirty research-based artistic projects exploring machine vision, generative artificial intelligence, robotics, game engines, virtual reality, motion capture, sensing technologies, and computational environments. Together, these works question how perception, memory, embodiment, and materiality are being reconfigured in an age increasingly shaped by data and algorithmic systems.
 
 Rather than treating media art as a discrete discipline, _Diffraction Field_ proposes it as an open and unstable space of experimentation. Through artistic practice, critical inquiry, and technological imagination, the exhibition invites audiences to explore new ways of seeing, sensing, and understanding a rapidly transforming world.
+
+# Exhibition Documentation
+
+![Diffraction Field — audience and screen-based work](../../assets/diffraction-field-01.jpg)
+![Diffraction Field — VR and embodied interaction](../../assets/diffraction-field-02.jpg)
+![Diffraction Field — exhibition overview](../../assets/diffraction-field-03.jpg)
+![Diffraction Field — immersive projection environment](../../assets/diffraction-field-04.jpg)
+![Diffraction Field — interactive drawing work](../../assets/diffraction-field-05.jpg)
+![Diffraction Field — calligraphy and performance interface](../../assets/diffraction-field-06.jpg)
+![Diffraction Field — multi-screen installation](../../assets/diffraction-field-07.jpg)
+![Diffraction Field — installation entrance](../../assets/diffraction-field-08.jpg)
+![](https://p.ipic.vip/gao1t2.JPG)
+![](https://p.ipic.vip/x7bhcc.JPG)
+![](https://p.ipic.vip/gbcqeh.JPG)
 
 # Exhibition Information
 

@@ -1,3 +1,4 @@
+![Harmony of Time and Space — Secret Garden — exhibition poster](../../assets/harmony-of-time-and-space-poster.png)
 ![](https://p.ipic.vip/ts1gkq.jpeg)
 ![](https://p.ipic.vip/p51lke.jpeg)
 ![](https://p.ipic.vip/mijsrv.jpeg)

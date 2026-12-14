@@ -62,7 +62,7 @@
 [[The New Academy Approach of Chinese Contemporary Art]]
 ### Da Wan Shi Ju
 [[Da Wan Shi Ju]]
-## Venice Biennale Parallel Exhibition
+### Venice Biennale Parallel Exhibition
 [[Venice Biennale Parallel Exhibition]]
 ## 2021
 ### The Flow- Li Yuyu

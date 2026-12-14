@@ -854,6 +854,22 @@ img {
   opacity: 1;
 }
 
+.content-item__poster {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+  margin: 0 0 14px;
+  object-fit: contain;
+  object-position: center;
+  background: transparent;
+  box-shadow: none;
+}
+
+.page-curation .content-item__poster {
+  margin-bottom: 14px;
+}
+
 .content-item:hover {
   text-decoration: none;
   transform: translateX(0.14em);

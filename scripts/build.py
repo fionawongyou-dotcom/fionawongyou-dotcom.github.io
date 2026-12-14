@@ -598,15 +598,23 @@ def render_content_item(
     show_summary: bool = False,
     show_meta: bool = False,
     meta_text: str | None = None,
+    poster_thumb: bool = False,
 ) -> str:
     label = html.escape(node.title)
     if node.page:
         thumb = ""
         if node.page.image:
-            thumb = (
-                f'<span class="content-item__thumb" style="background-image:url('
-                f'{html.escape(node.page.image, quote=True)});"></span>'
-            )
+            image_url = html.escape(node.page.image, quote=True)
+            if poster_thumb:
+                thumb = (
+                    f'<img class="content-item__poster" '
+                    f'src="{image_url}" alt="{label}" loading="lazy">'
+                )
+            else:
+                thumb = (
+                    f'<span class="content-item__thumb" style="background-image:url('
+                    f'{image_url});"></span>'
+                )
         summary = (
             f'<span class="content-item__summary">{html.escape(node.page.summary or "Open entry")}</span>'
             if show_summary
@@ -669,14 +677,17 @@ def render_section_branch(
         and not section_items
         and slugify(link_items[0].title) == slugify(node.title)
     ):
-        year = item_year or (infer_page_year(link_items[0].page) if section_title == "Curation" else None)
-        return render_content_item(link_items[0], prefix, meta_text=year)
+        return render_content_item(
+            link_items[0],
+            prefix,
+            poster_thumb=section_title == "Curation",
+        )
 
     links_html = "".join(
         render_content_item(
             child,
             prefix,
-            meta_text=item_year or (infer_page_year(child.page) if section_title == "Curation" else None),
+            poster_thumb=section_title == "Curation",
         )
         for child in link_items
     )

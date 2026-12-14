@@ -1,1 +1,1 @@
-![](https://p.ipic.vip/22ljm7.jpeg)
+![The Cure Room · 1st Dose — exhibition poster](../../assets/1st-dose-poster.png)

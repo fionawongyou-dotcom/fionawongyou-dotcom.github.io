@@ -13,6 +13,18 @@ As part of Pingshan Art Museum's ongoing _Homeland_ series, _Interface Journey_ 
 
 Rather than emphasizing spectacle, the exhibition advocates a reflective mode of public engagement. It asks how public art can create spaces for contemplation, how cultural transmission may occur through subtle encounters, and how artistic imagination can deepen our understanding of place, community, and the conditions of modern life.
 
+# Exhibition Documentation
+
+![Da Wan Shi Ju: Interface Journey — site installation in the courtyard](../../assets/da-wan-shiju-01.jpg)
+![Da Wan Shi Ju: Interface Journey — exterior view with installed works](../../assets/da-wan-shiju-02.jpg)
+![Da Wan Shi Ju: Interface Journey — installation and visitors in a historic room](../../assets/da-wan-shiju-03.jpg)
+![Da Wan Shi Ju: Interface Journey — green-lit interior installation](../../assets/da-wan-shiju-04.jpg)
+![Da Wan Shi Ju: Interface Journey — sculptural work in the doorway](../../assets/da-wan-shiju-05.jpg)
+![Da Wan Shi Ju: Interface Journey — courtyard exhibition view](../../assets/da-wan-shiju-06.jpg)
+![Da Wan Shi Ju: Interface Journey — site-specific works and visitors](../../assets/da-wan-shiju-07.jpg)
+![Da Wan Shi Ju: Interface Journey — courtyard performance view](../../assets/da-wan-shiju-08.jpg)
+![Da Wan Shi Ju: Interface Journey — wall-based exhibition works](../../assets/da-wan-shiju-09.jpg)
+
 # Exhibition Information
 
 **Curator:** Fiona You WANG

@@ -1,4 +1,4 @@
-![](https://p.ipic.vip/gdrng8.png)
+![Altering Nature: Exploring Life in Computational Art — exhibition poster](../../assets/altering-nature-poster.jpg)
 # Altering Nature: Exploring Life in Computational Art
 
 # Exhibition Statement
@@ -10,6 +10,12 @@ Bringing together artists and researchers from the Hong Kong University of Scien
 The exhibition proposes “altering nature” not simply as an act of technological intervention, but as a condition of contemporary existence. Climate change, ecological transformation, algorithmic governance, and synthetic life have fundamentally challenged traditional distinctions between the natural and the artificial. In response, the artworks explore processes of adaptation, mutation, emergence, and becoming, revealing nature as a dynamic and continuously evolving assemblage rather than a fixed state.
 
 Rather than positioning technology in opposition to nature, _Altering Nature_ invites audiences to consider how biological and computational systems increasingly co-produce one another. Through critical reflection and speculative imagination, the exhibition opens new perspectives on life in an era shaped by data, intelligent machines, and ecological uncertainty.
+
+# Exhibition Documentation
+
+![Altering Nature — exhibition documentation view 1](../../assets/altering-nature-01.jpg)
+![Altering Nature — exhibition documentation view 2](../../assets/altering-nature-02.jpg)
+![Altering Nature — exhibition documentation view 3](../../assets/altering-nature-03.jpg)
 ![](https://library.hkust.edu.hk/sites/default/files/2025-11/Altering%20Nature%20Exploring%20Life%20in%20Computational%20Art%203%20%281%29.jpg)
 ![](https://library.hkust.edu.hk/sites/default/files/2025-11/Altering%20Nature%20Exploring%20Life%20in%20Computational%20Art%204%20%281%29.jpg)
 ![](https://library.hkust.edu.hk/sites/default/files/2025-11/Altering%20Nature%20Exploring%20Life%20in%20Computational%20Art%206%20%281%29.jpg)
